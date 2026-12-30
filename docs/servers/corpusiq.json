@@ -1,0 +1,9 @@
+{
+  "name": "CorpusIQ",
+  "text": "Ask your business data questions across Google Search Console, Analytics and Ads, with cited answers.",
+  "ask": "Why did organic traffic drop?",
+  "site": "https://www.corpusiq.io/mcp",
+  "group": "Community servers",
+  "access": "sign-in",
+  "url": "https://mcp2.corpusiq.io/mcp"
+}
