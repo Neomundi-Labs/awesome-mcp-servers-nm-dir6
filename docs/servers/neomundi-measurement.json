@@ -1,7 +1,7 @@
 {
   "name": "NeoMundi Measurement",
   "text": "Measure an AI execution and inspect which signals were available.",
-  "ask": "Which signals are available for this AI execution?",
+  "ask": "Which signals were measured?",
   "site": "https://github.com/neomundi-io/neomundi-measurement-mcp",
   "group": "Official servers",
   "access": "sign-in",
