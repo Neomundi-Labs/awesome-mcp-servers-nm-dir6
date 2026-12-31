@@ -483,6 +483,7 @@ Made by people outside Flisk. We looked at each one when it was added, and we do
   `claude mcp add agentschat -- npx -y agentschat-mcp@latest`
 - **[AI K-Stock Data](https://aikstockdata.com/en/api)** · Assess · No account<br>
   Look up Korean stock closing prices, DART filings, periodic earnings, and price history (KOSPI/KOSDAQ/KONEX).<br>
+  [![Flisk Ranker](https://ranker.flisk.si/badge/na77tech-creator-aikstockdata.svg?period=weekly&size=small)](https://ranker.flisk.si/p/na77tech-creator-aikstockdata)<br>
   `claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp`
 - **[Altworthy](https://altworthy.com/agents)** · Assess · No account<br>
   Find alternatives to Big Tech apps and compare who owns them, what they cost and which licenses they use.<br>
